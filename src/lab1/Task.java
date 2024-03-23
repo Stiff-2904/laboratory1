@@ -18,6 +18,10 @@ public class Task {
         return isComplete;
     }
     
+    public void setIsComplete(boolean isTaskChecked){
+        this.isComplete = isTaskChecked;
+    }
+    
     @Override
     public String toString(){
         return name + (isComplete ? "(Completada)" : " " );
